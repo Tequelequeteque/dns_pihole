@@ -1,0 +1,31 @@
+# Pi-hole sensitive data
+etc-pihole/cli_pw
+etc-pihole/setupVars.conf
+
+# Pi-hole databases and backups
+etc-pihole/gravity_backups/
+etc-pihole/config_backups/
+etc-pihole/migration_backup/
+etc-pihole/pihole-FTL.db
+etc-pihole/pihole-FTL.db.*
+
+# List cache
+etc-pihole/listsCache/
+
+# DHCP leases
+etc-pihole/dhcp.leases
+
+# Logs
+etc-pihole/*.log
+etc-pihole/pihole.log.*
+etc-pihole/pihole-FTL.log.*
+
+# Docker volumes and temporary files
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Environment files
+.env
+.env.local
